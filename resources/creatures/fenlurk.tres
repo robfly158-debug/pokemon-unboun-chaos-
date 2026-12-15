@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "fenlurk"
+display_name = "Fenlurk"
+types = Array[String](["Verdant", "Umbra"])
+base_hp = 65
+base_attack = 72
+base_defense = 58
+base_speed = 68
+learnset = {
+"ramscharge": 1,
+"thorn_lash": 4,
+"static_jolt": 20
+}
+evolves_into = ""
+evolves_at_level = 0
+description = "Fenbit's evolved form. Hunts at dusk along the treeline, using its lengthened thorn-vines to snare prey from a distance."

@@ -1,0 +1,81 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/battle_controller.gd" id="1"]
+
+[node name="Battle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+
+[node name="TopRow" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PlayerPanel" type="VBoxContainer" parent="VBox/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NameLabel" type="Label" parent="VBox/TopRow/PlayerPanel"]
+layout_mode = 2
+text = "Player Creature"
+
+[node name="HPBar" type="ProgressBar" parent="VBox/TopRow/PlayerPanel"]
+layout_mode = 2
+max_value = 1.0
+value = 1.0
+show_percentage = false
+
+[node name="WildPanel" type="VBoxContainer" parent="VBox/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="NameLabel" type="Label" parent="VBox/TopRow/WildPanel"]
+layout_mode = 2
+text = "Wild Creature"
+horizontal_alignment = 2
+
+[node name="HPBar" type="ProgressBar" parent="VBox/TopRow/WildPanel"]
+layout_mode = 2
+max_value = 1.0
+value = 1.0
+show_percentage = false
+
+[node name="LogPanel" type="PanelContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 160)
+
+[node name="LogLabel" type="RichTextLabel" parent="VBox/LogPanel"]
+layout_mode = 2
+bbcode_enabled = false
+scroll_following = true
+
+[node name="ActionRow" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="MoveButtons" type="HBoxContainer" parent="VBox/ActionRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OtherButtons" type="HBoxContainer" parent="VBox/ActionRow"]
+layout_mode = 2
+
+[node name="RunButton" type="Button" parent="VBox/ActionRow/OtherButtons"]
+layout_mode = 2
+text = "Run"
+
+[node name="CatchButton" type="Button" parent="VBox/ActionRow/OtherButtons"]
+layout_mode = 2
+text = "Catch"

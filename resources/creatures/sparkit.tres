@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "sparkit"
+display_name = "Sparkit"
+types = Array[String](["Volt"])
+base_hp = 38
+base_attack = 42
+base_defense = 35
+base_speed = 72
+learnset = {
+"ramscharge": 1,
+"static_jolt": 6
+}
+evolves_into = ""
+evolves_at_level = 0
+description = "A fist-sized creature that builds static charge by rubbing against dry grass. Harmless until startled."

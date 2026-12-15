@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MoveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "thorn_lash"
+display_name = "Thorn Lash"
+type = "Verdant"
+power = 35
+accuracy = 100
+max_pp = 30
+category = "Physical"
+description = "Strikes with a whip of thorned vines."

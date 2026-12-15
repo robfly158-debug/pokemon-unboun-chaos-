@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "fenbit"
+display_name = "Fenbit"
+types = Array[String](["Verdant"])
+base_hp = 45
+base_attack = 48
+base_defense = 40
+base_speed = 55
+learnset = {
+"ramscharge": 1,
+"thorn_lash": 4
+}
+evolves_into = "fenlurk"
+evolves_at_level = 16
+description = "A small, wiry creature that nests in overgrown fence lines. Chews through root systems to clear its own paths."
