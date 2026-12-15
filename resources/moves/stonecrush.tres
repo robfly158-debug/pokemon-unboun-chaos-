@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MoveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "stonecrush"
+display_name = "Stone Crush"
+type = "Stone"
+power = 50
+accuracy = 90
+max_pp = 15
+category = "Physical"
+description = "The full weight of a grave-slab, dropped without warning."

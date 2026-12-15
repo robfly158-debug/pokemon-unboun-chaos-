@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "hollowyn"
+display_name = "Hollowyn"
+types = Array[String](["Lumen", "Umbra"])
+base_hp = 40
+base_attack = 40
+base_defense = 40
+base_speed = 55
+learnset = {
+"lumenflare": 1,
+"dreadhowl": 4,
+"hollowgaze": 8
+}
+evolves_into = ""
+evolves_at_level = 0
+description = "A drifting pale light that leads travelers off the path, not out of malice — it genuinely seems to think it's helping."

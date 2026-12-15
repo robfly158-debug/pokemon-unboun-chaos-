@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "crowvane"
+display_name = "Crowvane"
+types = Array[String](["Gale", "Umbra"])
+base_hp = 36
+base_attack = 50
+base_defense = 32
+base_speed = 80
+learnset = {
+"windslice": 1,
+"hollowgaze": 10
+}
+evolves_into = ""
+evolves_at_level = 0
+description = "Perches motionless on fence posts and weather vanes for hours, always facing whichever way trouble is coming from."

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "mireloch"
+display_name = "Mireloch"
+types = Array[String](["Tide"])
+base_hp = 50
+base_attack = 45
+base_defense = 50
+base_speed = 40
+learnset = {
+"ramscharge": 1,
+"tidelash": 5
+}
+evolves_into = ""
+evolves_at_level = 0
+description = "Lives at the bottom of still ponds and flooded basements. Surfaces only when the water above goes quiet for too long."

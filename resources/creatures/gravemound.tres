@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "gravemound"
+display_name = "Gravemound"
+types = Array[String](["Stone", "Umbra"])
+base_hp = 70
+base_attack = 60
+base_defense = 75
+base_speed = 20
+learnset = {
+"ramscharge": 1,
+"stonecrush": 6
+}
+evolves_into = ""
+evolves_at_level = 0
+description = "A slow accumulation of packed earth and old roots, shaped roughly like whatever is buried underneath it."

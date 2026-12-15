@@ -1,17 +1,17 @@
-[gd_scene load_steps=16 format=3]
+[gd_scene load_steps=25 format=3]
 
 [ext_resource type="Script" path="res://scripts/overworld_controller.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/player_controller.gd" id="2"]
 [ext_resource type="Script" path="res://scripts/wild_encounter_zone.gd" id="3"]
 
 [sub_resource type="BoxMesh" id="GroundMesh"]
-size = Vector3(60, 1, 60)
+size = Vector3(120, 1, 120)
 
 [sub_resource type="StandardMaterial3D" id="GroundMaterial"]
 albedo_color = Color(0.22, 0.42, 0.2, 1)
 
 [sub_resource type="BoxShape3D" id="GroundShape"]
-size = Vector3(60, 1, 60)
+size = Vector3(120, 1, 120)
 
 [sub_resource type="CapsuleMesh" id="PlayerMesh"]
 radius = 0.4
@@ -33,6 +33,36 @@ transparency = 1
 
 [sub_resource type="BoxShape3D" id="GrassShape"]
 size = Vector3(10, 1.2, 10)
+
+[sub_resource type="BoxMesh" id="AshfieldMesh"]
+size = Vector3(12, 1.2, 12)
+
+[sub_resource type="StandardMaterial3D" id="AshfieldMaterial"]
+albedo_color = Color(0.5, 0.18, 0.1, 0.55)
+transparency = 1
+
+[sub_resource type="BoxShape3D" id="AshfieldShape"]
+size = Vector3(12, 1.2, 12)
+
+[sub_resource type="BoxMesh" id="MireMesh"]
+size = Vector3(14, 1.0, 14)
+
+[sub_resource type="StandardMaterial3D" id="MireMaterial"]
+albedo_color = Color(0.12, 0.3, 0.42, 0.6)
+transparency = 1
+
+[sub_resource type="BoxShape3D" id="MireShape"]
+size = Vector3(14, 1.0, 14)
+
+[sub_resource type="BoxMesh" id="BoneyardMesh"]
+size = Vector3(12, 1.2, 12)
+
+[sub_resource type="StandardMaterial3D" id="BoneyardMaterial"]
+albedo_color = Color(0.3, 0.25, 0.35, 0.6)
+transparency = 1
+
+[sub_resource type="BoxShape3D" id="BoneyardShape"]
+size = Vector3(12, 1.2, 12)
 
 [sub_resource type="ProceduralSkyMaterial" id="SkyMaterial"]
 
@@ -85,17 +115,62 @@ spring_length = 6.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 current = true
 
-[node name="EncounterZone" type="Area3D" parent="."]
+[node name="OvergrowthZone" type="Area3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1, -8)
 script = ExtResource("3")
 possible_species = Array[String](["fenbit", "sparkit"])
+min_level = 3
+max_level = 6
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="EncounterZone"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OvergrowthZone"]
 mesh = SubResource("GrassMesh")
 surface_material_override/0 = SubResource("GrassMaterial")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="EncounterZone"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="OvergrowthZone"]
 shape = SubResource("GrassShape")
+
+[node name="AshfieldZone" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 1, -16)
+script = ExtResource("3")
+possible_species = Array[String](["cindermaw"])
+min_level = 4
+max_level = 8
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="AshfieldZone"]
+mesh = SubResource("AshfieldMesh")
+surface_material_override/0 = SubResource("AshfieldMaterial")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AshfieldZone"]
+shape = SubResource("AshfieldShape")
+
+[node name="MireZone" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 1, 26)
+script = ExtResource("3")
+possible_species = Array[String](["mireloch"])
+min_level = 3
+max_level = 7
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MireZone"]
+mesh = SubResource("MireMesh")
+surface_material_override/0 = SubResource("MireMaterial")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MireZone"]
+shape = SubResource("MireShape")
+
+[node name="BoneyardZone" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26, 1, 14)
+script = ExtResource("3")
+possible_species = Array[String](["gravemound", "crowvane", "hollowyn"])
+min_level = 6
+max_level = 11
+encounter_chance_per_step = 0.1
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="BoneyardZone"]
+mesh = SubResource("BoneyardMesh")
+surface_material_override/0 = SubResource("BoneyardMaterial")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BoneyardZone"]
+shape = SubResource("BoneyardShape")
 
 [node name="UI" type="CanvasLayer" parent="."]
 

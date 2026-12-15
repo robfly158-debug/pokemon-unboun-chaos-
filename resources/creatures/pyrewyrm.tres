@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "pyrewyrm"
+display_name = "Pyrewyrm"
+types = Array[String](["Ember", "Umbra"])
+base_hp = 62
+base_attack = 80
+base_defense = 55
+base_speed = 62
+learnset = {
+"ramscharge": 1,
+"emberbite": 5,
+"hollowgaze": 20,
+"cinderburst": 28
+}
+evolves_into = ""
+evolves_at_level = 0
+description = "Cindermaw's evolved form. Its flame burns without giving off heat to anything it doesn't mean to touch."

@@ -8,7 +8,7 @@ extends Node3D
 func _ready() -> void:
 	if GameState.party.is_empty():
 		GameState.start_new_game()
-		_set_status("New game started — walk into the tall grass to find a wild creature.")
+		_set_status("New game started — four areas to explore: grass, ashfield, mire, and the boneyard.")
 	elif BattleTransition.returning_from_battle:
 		player.global_position = BattleTransition.return_position
 		_set_status(_status_for_result(BattleTransition.last_result))

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MoveData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "emberbite"
+display_name = "Ember Bite"
+type = "Ember"
+power = 40
+accuracy = 100
+max_pp = 25
+category = "Physical"
+description = "A snapping bite that leaves faint scorch marks."

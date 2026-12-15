@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CreatureSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/creature_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "cindermaw"
+display_name = "Cindermaw"
+types = Array[String](["Ember"])
+base_hp = 42
+base_attack = 55
+base_defense = 38
+base_speed = 50
+learnset = {
+"ramscharge": 1,
+"emberbite": 5
+}
+evolves_into = "pyrewyrm"
+evolves_at_level = 18
+description = "Found curled in cold fireplaces and burned-out campsites, as if waiting for something to be lit again."
