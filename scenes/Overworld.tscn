@@ -1,8 +1,9 @@
-[gd_scene load_steps=25 format=3]
+[gd_scene load_steps=26 format=3]
 
 [ext_resource type="Script" path="res://scripts/overworld_controller.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/player_controller.gd" id="2"]
 [ext_resource type="Script" path="res://scripts/wild_encounter_zone.gd" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/PauseMenu.tscn" id="4"]
 
 [sub_resource type="BoxMesh" id="GroundMesh"]
 size = Vector3(120, 1, 120)
@@ -180,3 +181,5 @@ offset_top = 16.0
 offset_right = 600.0
 offset_bottom = 48.0
 text = ""
+
+[node name="PauseMenu" parent="." instance=ExtResource("4")]

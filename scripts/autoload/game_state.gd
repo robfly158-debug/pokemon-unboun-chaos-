@@ -11,6 +11,10 @@ var inventory: Dictionary = {}       # item_id -> count
 var player_position: Vector3 = Vector3.ZERO
 var player_name: String = "Trainer"
 
+## Runtime-only debug flag, set from the debug cheat menu (pause_menu.gd).
+## Never saved to disk.
+var debug_no_encounters: bool = false
+
 signal creature_fainted(member: PartyMember)
 signal creature_evolved(member: PartyMember, from_id: String, to_id: String)
 

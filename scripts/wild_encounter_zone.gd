@@ -28,6 +28,8 @@ func _on_body_exited(body: Node3D) -> void:
 func _physics_process(_delta: float) -> void:
 	if not _player_inside or possible_species.is_empty():
 		return
+	if GameState.debug_no_encounters:
+		return
 	var player := get_tree().get_first_node_in_group("player")
 	if player == null:
 		return
